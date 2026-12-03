@@ -1,4 +1,4 @@
-package DayTwo;
+package Day2;
 
 
 import java.io.File;
@@ -23,7 +23,7 @@ public class Answer {
         positionMap.put('v', 6);
 
         try {
-            scanner = new Scanner(new File("src/DayTwo/Input.txt"));
+            scanner = new Scanner(new File("src/Day2/Input.txt"));
         } catch (FileNotFoundException e) {
             throw new RuntimeException(e);
         }

@@ -1,4 +1,4 @@
-package DayOne;
+package Day1;
 
 import java.io.File;
 import java.io.FileNotFoundException;
@@ -10,7 +10,7 @@ public class Answer {
 
     static {
         try {
-            scanner = new Scanner(new File("src/DayOne/Input.txt"));
+            scanner = new Scanner(new File("src/Day1/Input.txt"));
         } catch (FileNotFoundException e) {
             throw new RuntimeException(e);
         }
