@@ -2,7 +2,6 @@ package Day4;
 
 import java.io.File;
 import java.io.FileNotFoundException;
-import java.lang.classfile.instruction.CharacterRange;
 import java.util.ArrayList;
 import java.util.List;
 import java.util.Scanner;
